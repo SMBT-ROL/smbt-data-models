@@ -3,6 +3,8 @@
     "EnvironmentalEvent": "https://vocab.egm.io/EnvironmentalEvent",
     "SanitaryEvent": "https://vocab.egm.io/SanitaryEvent",
     "ZoosanitaryEvent": "https://vocab.egm.io/ZoosanitaryEvent",
-    "regulatory": "https://vocab.egm.io/regulatory"
+    "InformationEvent": "https://vocab.egm.io/InformationEvent",
+    "regulatory": "https://vocab.egm.io/regulatory",
+    "source": "https://vocab.egm.io/source"
   }
 }
